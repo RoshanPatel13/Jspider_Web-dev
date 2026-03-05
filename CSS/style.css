@@ -1,0 +1,60 @@
+*{
+    margin:0; /* remove default margin fromm all tags*/
+    padding:0; /* remove default padding fromm all tags*/
+    box-sizing: border-box; /* take only the size mention by user (for margind and padding )*/
+    font-family: cursive;
+    
+}
+/*html,body{
+    height: 100%;
+    width:100%
+}*/
+nav,header,aside,main,footer{
+    border:5px,solid,black;
+    
+}
+
+.layout{
+
+    display:grid;/* this property is used to make layout of the page */
+    grid-template-columns:1fr 2fr;
+    grid-template-rows: 30vh 70vh 1fr 30vh ;
+    grid-template-areas:
+      "nav nav" 
+      "header header"  
+      "sidebar main" 
+      "footer footer"
+      ;
+}
+nav{
+    grid-area: nav;
+    text-align: center;
+    align-content: center;
+   
+
+}
+header{
+    grid-area: header;
+    text-align: center;
+    align-content: center;
+    
+}
+aside{
+    grid-area: sidebar;
+    height:100vh;
+    overflow-y: scroll;
+    
+
+}
+main{
+    grid-area: main;
+    /*overflow-y: scroll;
+*/   
+}
+footer{
+   grid-area: footer;
+   text-align: center;
+   align-content: center;
+   
+   
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Form</h1>
+    <fieldset style="width: 500px;">
+    <legend>Login Form</legend>
+    <form action="redirectionurl" method="get">
+        <label> FullName</label><br>
+        <input type="text" placeholder="Enter FullName"><br>
+        <label>Password</label><br>
+        <input type="password" placeholder="Password"><br>
+        <input type="submit" value="login"><br>
+     
+   
+    </form>
+     
+    </fieldset>
+    <h1>Form Example_2</h1>
+    <div id="main">
+    <fieldset style="width: 450px;">
+        <legend>Example_2 </legend>
+        <form  id="form2" action="redirectionurl" method="post">
+            <label>FullName</label><br>
+            <input type="text" placeholder="Enter Your fullName"
+            maxlength="6" minlength="3" required name="username"><br>
+            <label>Password</label><br>
+            <input type="password" placeholder="Password"><br>
+            <label>Email</label><br>
+            <input type="email" placeholder="E-mail"name="email"><br>
+            <label>Phone Number</label><br>
+            <input type="tel" placeholder="PhoneNo" name="Phoneno"
+             pattern="(\+91[\-\s]?)?[6-9]{1}[0-9]{9}"><br>
+            <label>select File</label><br>
+            <input type="file" accept=".pdf,.jpeg" ><br>
+
+            <input type="radio" name="gender" >
+            <label>Male</label>
+            <input type="radio" name="gender">
+            <label>Female</label>
+            <input type="radio" name="gender">
+            <label>Others</label>
+            <br>
+            <input type="checkbox">
+            <label>Agree to T&C<sup>*</sup></label><br>
+            <label>Quatity</label>
+            <input type="number" placeholder="quantity"><br>
+            <input type="range" ><br>
+            <input type="search"><br>
+            <input type="submit">
+            <input type="reset">
+
+        </form>
+    </fieldset>
+
+    </div>
+
+
+</body>
+</html>
