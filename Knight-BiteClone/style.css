@@ -1,0 +1,157 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Helvetica;
+}
+/* Home Page Css */
+nav{
+ display: flex;
+ justify-content: space-between;
+  align-items: center; /* elements present inside the navbar vertically centered */
+ background-color:rgba(192, 20, 20,0.2);
+ padding: 2rem ;
+ position:fixed;
+ top:0px;
+ width: 100%;
+
+  ul{
+        display: flex;
+        list-style: none;
+        gap:32px;
+    }
+
+
+} 
+a{
+    text-decoration: none;
+}
+.navlinks a{
+   color: white;
+}
+.navlinks a:hover{
+    color:hotpink;
+}
+.home-header{
+    min-height: 100vh;
+    background: url(./assets/images/app-link-background.svg) no-repeat center/cover ;
+    text-align: center;
+    align-content: center;
+    color: white;
+    h1{
+        font-size: 4rem;
+        margin: 2rem;
+    }
+    #ios-store{
+        height: 54px;
+    }
+    .stores{
+        display: flex;
+         justify-content: center;
+        align-items: center;
+       
+        gap: 20px;
+
+    }
+  
+
+}
+.banner1{
+    background: url(./assets/images/banner-1.webp)
+    no-repeat center/cover;
+    min-height: 100vh;
+    text-align: center;
+    align-content: center;
+    font-size: 3rem;
+    color: white;
+
+}
+.banner2{
+    background: url(./assets/images/banner-2.webp)
+    no-repeat center/cover;
+    min-height: 100vh;
+    text-align:center;
+    align-content: center;
+    font-size: 3rem;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+  
+.menu-btn {
+   background-color: transparent;
+   color: white;
+   border: 2px solid white;
+   padding: .5rem;
+   border-radius: 1rem;
+    
+}
+ }
+.connectus{
+    padding: 2rem;
+     h1{
+        text-align: center;
+        margin-bottom: 2rem;
+        font-size: 2.5rem;
+     }
+}
+
+ .connectus-inner
+ {
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr ;
+    gap:20rem;
+    line-height: 2rem;
+    h3{
+        margin-bottom: 1rem;
+    }
+
+
+ }
+ .about-header{
+    background: url(./assets/images/banner-about.webp)
+     no-repeat center/cover;
+      min-height: 100vh;
+    
+    text-align: center;
+    align-content: center;
+    color: white;
+    h1{
+        width: 50%;
+        padding: 3rem;
+        text-align: left;
+        font-size: 50px;
+      
+    }
+ }
+ .content-about{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: .5fr 1fr 1fr .5fr;
+    grid-template-areas: "top-left top right"
+                         " "
+    
+    ;
+    font-size: 25px;
+    gap:1rem;
+    line-height: 2rem;
+    padding: 2rem;
+    
+     .about-img{
+        height: 100%;
+        width: 100%;
+        
+     }
+    
+
+ }
+ .menu-header{
+    
+    background: url(./assets/images/banner-menu1.webp) no-repeat center/cover;
+    height: 100vh; 
+    
+    
+ }
