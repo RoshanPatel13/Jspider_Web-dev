@@ -88,7 +88,24 @@ a{
    border-radius: 1rem;
     
 }
- }
+}
+.features-section{
+    min-height: 100vh;
+
+     h1{
+        font-size: 30px;
+        text-align: center;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+   div{ 
+    display: flex;
+    padding: 20px;
+    
+   }
+   
+}
+
+ 
 .connectus{
     padding: 2rem;
      h1{
@@ -103,7 +120,7 @@ a{
     
     display: grid;
     grid-template-columns: 1fr 1fr 2fr ;
-    gap:20rem;
+    gap:2rem;
     line-height: 2rem;
     h3{
         margin-bottom: 1rem;
@@ -151,7 +168,152 @@ a{
  .menu-header{
     
     background: url(./assets/images/banner-menu1.webp) no-repeat center/cover;
-    height: 100vh; 
+    height: 100vh;     
+ }
+ .menu-section{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    align-content: center;
+    justify-content: center;
+    margin: 20px;
+    padding: 20px;
     
+
+    .icons-menu{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin:45px;
+        padding: 28px;
+        gap:15px;
+        color: white;
+        font-size: 35px;
+    }
     
+   
+ }
+
+ .menu-section2{
+    height: 80vh;
+    width: 100vw;
+    .franchise-content-1{
+        
+        border-bottom: solid rgb(134, 43, 159) 6px ;
+    }
+    
+ }
+
+ 
+    /*media query is used to create responsive ui*/
+    @media(min-width:1px) and (max-width:569px){
+     .features{
+        flex-direction: column;
+
+     }
+     .connectus-inner{
+        grid-template-columns: 1fr;
+     }
+     .content-about{
+        grid-template-columns: 1fr;
+     }
+     .about-header{
+        h1{
+            font-size: 1rem;
+            width: 80%;
+        }
+     }
+
+     .banner2{
+        p{
+            font-size: 1.3em;
+        }
+     }
+     .banner1{
+        h1{
+            font-size: 2.2rem;
+        }
+     }
+     .menu-section{
+        grid-template-columns: 1fr;
+     }
+
+    }
+
+    .banner-franchise{
+    height: 100vh;
+    width: 100%;
+    
+
+    video
+    {
+        width: 100%;
+    }
+    h1{
+        position: absolute;
+        font-size: 40px;
+        font-weight: 1500;
+        right: 30%;
+        top: 50%;
+        z-index: 1;
+        color: white;
+        background-color: black;
+        
+    }
+    h4{
+        font-size: 25px;
+        font-weight: 1500;
+        position: absolute;
+        left: 35%;
+        top: 60%;
+        z-index: 1;
+        color: white;
+        background-color: black;
+    }
+    #apply-fran{
+        position: absolute;
+        z-index: 1;
+        left: 600px;
+        bottom: 200px;
+        background-color: rgb(190, 22, 154);
+        color: white;
+        height: 50px;
+        width: 150px;
+        border-radius: 35px;
+        border: solid 2px white;
+       
+    }
+    }
+    
+   .franchise-section1{
+   
+    border-bottom: solid 5px rgb(146, 43, 146);
+    height: 40vh;
+    width: 100vw;
+    font-size: 1.2rem;
+    text-align: center;
+    line-height:1.5rem;
+    p{
+        font-weight: 300;
+        
+    }
+   }
+ .franchise-section2{
+    height: 50vh;
+    width: 100vw;
+    h1{
+        text-align: center;
+        margin: 2rem;
+    }
+    border-bottom: solid 5px rgb(146, 43, 146);
+   
+ }
+ .icon-container{
+    display: grid;
+      grid-template-columns:repeat(5,1fr);
+      padding: 1rem;
+      gap: 5px;
+      line-height: 1.5;
+     
  }
